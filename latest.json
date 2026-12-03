@@ -1,6 +1,6 @@
 {
- "collected_at": "2026-12-02T10:40:02+09:00",
- "date": "2026-12-02",
+ "collected_at": "2026-12-03T10:40:02+09:00",
+ "date": "2026-12-03",
  "ok": true,
  "complexes": [
   {
@@ -24,17 +24,17 @@
     },
     {
      "type": "150B",
-     "units": 7,
-     "postings": 90,
+     "units": 8,
+     "postings": 89,
      "min": 28.0,
      "max": 32.0,
-     "avg": 30.1,
+     "avg": 30.34,
      "median": 30.0
     },
     {
      "type": "150C",
      "units": 17,
-     "postings": 59,
+     "postings": 58,
      "min": 27.0,
      "max": 33.0,
      "avg": 30.17,
@@ -89,7 +89,7 @@
      "total_floors": "27",
      "building": "210동",
      "direction": "남향",
-     "confirmed": "2026-12-01",
+     "confirmed": "2026-12-02",
      "postings": 30
     },
     {
@@ -99,7 +99,7 @@
      "total_floors": "27",
      "building": "410동",
      "direction": "남향",
-     "confirmed": "2026-12-01",
+     "confirmed": "2026-12-02",
      "postings": 9
     },
     {
@@ -129,8 +129,8 @@
      "total_floors": "25",
      "building": "203동",
      "direction": "남동향",
-     "confirmed": "2026-12-01",
-     "postings": 19
+     "confirmed": "2026-12-03",
+     "postings": 18
     },
     {
      "type": "150B",
@@ -139,7 +139,7 @@
      "total_floors": "25",
      "building": "203동",
      "direction": "남동향",
-     "confirmed": "2026-12-01",
+     "confirmed": "2026-12-02",
      "postings": 12
     },
     {
@@ -168,9 +168,19 @@
      "floor": "14",
      "total_floors": "25",
      "building": "203동",
+     "direction": "남향",
+     "confirmed": "2026-12-03",
+     "postings": 34
+    },
+    {
+     "type": "150B",
+     "price": 32.0,
+     "floor": "중",
+     "total_floors": "25",
+     "building": "203동",
      "direction": "남서향",
-     "confirmed": "2026-12-01",
-     "postings": 45
+     "confirmed": "2026-12-02",
+     "postings": 11
     },
     {
      "type": "150B",
@@ -199,7 +209,7 @@
      "total_floors": "20",
      "building": "202동",
      "direction": "남서향",
-     "confirmed": "2026-12-02",
+     "confirmed": "2026-12-03",
      "postings": 28
     },
     {
@@ -210,7 +220,7 @@
      "building": "202동",
      "direction": "남향",
      "confirmed": "2026-12-02",
-     "postings": 9
+     "postings": 8
     },
     {
      "type": "150C",
@@ -218,8 +228,8 @@
      "floor": "저",
      "total_floors": "18",
      "building": "301동",
-     "direction": "남서향",
-     "confirmed": "2026-12-01",
+     "direction": "남향",
+     "confirmed": "2026-12-02",
      "postings": 2
     },
     {
@@ -335,22 +345,22 @@
     {
      "type": "150C",
      "price": 33.0,
+     "floor": "중",
+     "total_floors": "18",
+     "building": "309동",
+     "direction": "남동향",
+     "confirmed": "2026-12-02",
+     "postings": 2
+    },
+    {
+     "type": "150C",
+     "price": 33.0,
      "floor": "고",
      "total_floors": "18",
      "building": "309동",
      "direction": "남서향",
      "confirmed": "2026-12-01",
      "postings": 1
-    },
-    {
-     "type": "150C",
-     "price": 33.0,
-     "floor": "중",
-     "total_floors": "18",
-     "building": "309동",
-     "direction": "남동향",
-     "confirmed": "2026-11-20",
-     "postings": 2
     }
    ]
   },
@@ -366,7 +376,7 @@
     {
      "type": "144A",
      "units": 5,
-     "postings": 28,
+     "postings": 27,
      "min": 27.5,
      "max": 30.0,
      "avg": 28.5,
@@ -375,7 +385,7 @@
     {
      "type": "152B",
      "units": 12,
-     "postings": 60,
+     "postings": 57,
      "min": 27.7,
      "max": 30.0,
      "avg": 28.59,
@@ -400,7 +410,7 @@
      "total_floors": "21",
      "building": "111동",
      "direction": "남동향",
-     "confirmed": "2026-12-02",
+     "confirmed": "2026-12-03",
      "postings": 17
     },
     {
@@ -410,8 +420,8 @@
      "total_floors": "21",
      "building": "111동",
      "direction": "남동향",
-     "confirmed": "2026-12-01",
-     "postings": 5
+     "confirmed": "2026-12-02",
+     "postings": 4
     },
     {
      "type": "144A",
@@ -461,7 +471,7 @@
      "building": "107동",
      "direction": "남향",
      "confirmed": "2026-12-02",
-     "postings": 6
+     "postings": 5
     },
     {
      "type": "152B",
@@ -490,8 +500,8 @@
      "total_floors": "19",
      "building": "104동",
      "direction": "남향",
-     "confirmed": "2026-11-28",
-     "postings": 12
+     "confirmed": "2026-12-03",
+     "postings": 11
     },
     {
      "type": "152B",
@@ -500,8 +510,8 @@
      "total_floors": "21",
      "building": "102동",
      "direction": "남향",
-     "confirmed": "2026-12-02",
-     "postings": 24
+     "confirmed": "2026-12-03",
+     "postings": 23
     },
     {
      "type": "152B",
@@ -510,7 +520,7 @@
      "total_floors": "21",
      "building": "109동",
      "direction": "남향",
-     "confirmed": "2026-12-01",
+     "confirmed": "2026-12-03",
      "postings": 2
     },
     {
@@ -567,7 +577,7 @@
     {
      "type": "150A",
      "units": 2,
-     "postings": 11,
+     "postings": 10,
      "min": 34.0,
      "max": 35.0,
      "avg": 34.5,
@@ -576,7 +586,7 @@
     {
      "type": "150B",
      "units": 1,
-     "postings": 3,
+     "postings": 2,
      "min": 33.7,
      "max": 33.7,
      "avg": 33.7,
@@ -602,7 +612,7 @@
      "building": "111동",
      "direction": "남서향",
      "confirmed": "2026-12-01",
-     "postings": 2
+     "postings": 1
     },
     {
      "type": "150B",
@@ -612,7 +622,7 @@
      "building": "106동",
      "direction": "남향",
      "confirmed": "2026-12-01",
-     "postings": 3
+     "postings": 2
     }
    ]
   },
@@ -730,7 +740,7 @@
     {
      "type": "144A",
      "units": 5,
-     "postings": 20,
+     "postings": 18,
      "min": 33.5,
      "max": 45.0,
      "avg": 38.3,
@@ -739,7 +749,7 @@
     {
      "type": "145B",
      "units": 3,
-     "postings": 7,
+     "postings": 6,
      "min": 35.0,
      "max": 36.0,
      "avg": 35.33,
@@ -754,8 +764,8 @@
      "total_floors": "18",
      "building": "101동",
      "direction": "남향",
-     "confirmed": "2026-12-01",
-     "postings": 16
+     "confirmed": "2026-12-02",
+     "postings": 14
     },
     {
      "type": "144A",
@@ -804,8 +814,8 @@
      "total_floors": "16",
      "building": "109동",
      "direction": "남동향",
-     "confirmed": "2026-11-25",
-     "postings": 4
+     "confirmed": "2026-12-02",
+     "postings": 3
     },
     {
      "type": "145B",
