@@ -4233,5 +4233,126 @@
   "max": 36.0,
   "avg": 35.33,
   "median": 35.0
+ },
+ {
+  "date": "2026-12-12",
+  "complex": "마포래미안푸르지오",
+  "type": "149A",
+  "units": 6,
+  "postings": 47,
+  "min": 30.5,
+  "max": 33.0,
+  "avg": 31.57,
+  "median": 31.5
+ },
+ {
+  "date": "2026-12-12",
+  "complex": "마포래미안푸르지오",
+  "type": "150B",
+  "units": 8,
+  "postings": 82,
+  "min": 28.0,
+  "max": 32.0,
+  "avg": 30.34,
+  "median": 30.0
+ },
+ {
+  "date": "2026-12-12",
+  "complex": "마포래미안푸르지오",
+  "type": "150C",
+  "units": 15,
+  "postings": 56,
+  "min": 27.7,
+  "max": 33.0,
+  "avg": 30.39,
+  "median": 31.0
+ },
+ {
+  "date": "2026-12-12",
+  "complex": "공덕자이",
+  "type": "144A",
+  "units": 5,
+  "postings": 25,
+  "min": 27.5,
+  "max": 30.0,
+  "avg": 28.5,
+  "median": 28.0
+ },
+ {
+  "date": "2026-12-12",
+  "complex": "공덕자이",
+  "type": "152B",
+  "units": 11,
+  "postings": 54,
+  "min": 27.5,
+  "max": 30.0,
+  "avg": 28.54,
+  "median": 28.1
+ },
+ {
+  "date": "2026-12-12",
+  "complex": "마포프레스티지자이",
+  "type": "150A",
+  "units": 2,
+  "postings": 16,
+  "min": 34.0,
+  "max": 35.0,
+  "avg": 34.5,
+  "median": 34.5
+ },
+ {
+  "date": "2026-12-12",
+  "complex": "마포프레스티지자이",
+  "type": "150B",
+  "units": 2,
+  "postings": 3,
+  "min": 33.7,
+  "max": 34.0,
+  "avg": 33.85,
+  "median": 33.85
+ },
+ {
+  "date": "2026-12-12",
+  "complex": "래미안공덕4차",
+  "type": "141",
+  "units": 6,
+  "postings": 34,
+  "min": 22.5,
+  "max": 24.5,
+  "avg": 23.78,
+  "median": 24.0
+ },
+ {
+  "date": "2026-12-12",
+  "complex": "래미안공덕5차",
+  "type": "151",
+  "units": 2,
+  "postings": 2,
+  "min": 29.0,
+  "max": 32.0,
+  "avg": 30.5,
+  "median": 30.5
+ },
+ {
+  "date": "2026-12-12",
+  "complex": "마포자이힐스테이트라첼스",
+  "type": "144A",
+  "units": 7,
+  "postings": 21,
+  "min": 33.5,
+  "max": 45.0,
+  "avg": 39.57,
+  "median": 41.0
+ },
+ {
+  "date": "2026-12-12",
+  "complex": "마포자이힐스테이트라첼스",
+  "type": "145B",
+  "units": 3,
+  "postings": 7,
+  "min": 35.0,
+  "max": 36.0,
+  "avg": 35.33,
+  "median": 35.0
  }
 ]
