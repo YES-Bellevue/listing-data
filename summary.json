@@ -5322,5 +5322,126 @@
   "max": 36.0,
   "avg": 35.5,
   "median": 35.5
+ },
+ {
+  "date": "2026-12-21",
+  "complex": "마포래미안푸르지오",
+  "type": "149A",
+  "units": 5,
+  "postings": 43,
+  "min": 30.5,
+  "max": 32.0,
+  "avg": 31.28,
+  "median": 31.0
+ },
+ {
+  "date": "2026-12-21",
+  "complex": "마포래미안푸르지오",
+  "type": "150B",
+  "units": 7,
+  "postings": 82,
+  "min": 28.0,
+  "max": 32.0,
+  "avg": 29.96,
+  "median": 29.5
+ },
+ {
+  "date": "2026-12-21",
+  "complex": "마포래미안푸르지오",
+  "type": "150C",
+  "units": 16,
+  "postings": 53,
+  "min": 27.7,
+  "max": 33.0,
+  "avg": 30.37,
+  "median": 30.5
+ },
+ {
+  "date": "2026-12-21",
+  "complex": "공덕자이",
+  "type": "144A",
+  "units": 4,
+  "postings": 22,
+  "min": 28.0,
+  "max": 30.0,
+  "avg": 28.75,
+  "median": 28.5
+ },
+ {
+  "date": "2026-12-21",
+  "complex": "공덕자이",
+  "type": "152B",
+  "units": 12,
+  "postings": 48,
+  "min": 27.8,
+  "max": 30.0,
+  "avg": 28.54,
+  "median": 28.1
+ },
+ {
+  "date": "2026-12-21",
+  "complex": "마포프레스티지자이",
+  "type": "150A",
+  "units": 2,
+  "postings": 20,
+  "min": 34.0,
+  "max": 35.0,
+  "avg": 34.5,
+  "median": 34.5
+ },
+ {
+  "date": "2026-12-21",
+  "complex": "마포프레스티지자이",
+  "type": "150B",
+  "units": 2,
+  "postings": 7,
+  "min": 33.7,
+  "max": 34.0,
+  "avg": 33.85,
+  "median": 33.85
+ },
+ {
+  "date": "2026-12-21",
+  "complex": "래미안공덕4차",
+  "type": "141",
+  "units": 5,
+  "postings": 32,
+  "min": 22.5,
+  "max": 24.5,
+  "avg": 23.84,
+  "median": 24.0
+ },
+ {
+  "date": "2026-12-21",
+  "complex": "래미안공덕5차",
+  "type": "151",
+  "units": 2,
+  "postings": 2,
+  "min": 29.0,
+  "max": 32.0,
+  "avg": 30.5,
+  "median": 30.5
+ },
+ {
+  "date": "2026-12-21",
+  "complex": "마포자이힐스테이트라첼스",
+  "type": "144A",
+  "units": 7,
+  "postings": 28,
+  "min": 33.5,
+  "max": 46.0,
+  "avg": 39.71,
+  "median": 41.0
+ },
+ {
+  "date": "2026-12-21",
+  "complex": "마포자이힐스테이트라첼스",
+  "type": "145B",
+  "units": 2,
+  "postings": 7,
+  "min": 35.0,
+  "max": 36.0,
+  "avg": 35.5,
+  "median": 35.5
  }
 ]
