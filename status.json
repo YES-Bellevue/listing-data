@@ -1,38 +1,7 @@
 {
- "collected_at": "2026-12-23T10:40:01+09:00",
- "date": "2026-12-23",
- "ok": true,
- "error": null,
- "complexes": [
-  {
-   "name": "마포래미안푸르지오",
-   "ok": true,
-   "error": null
-  },
-  {
-   "name": "공덕자이",
-   "ok": true,
-   "error": null
-  },
-  {
-   "name": "마포프레스티지자이",
-   "ok": true,
-   "error": null
-  },
-  {
-   "name": "래미안공덕4차",
-   "ok": true,
-   "error": null
-  },
-  {
-   "name": "래미안공덕5차",
-   "ok": true,
-   "error": null
-  },
-  {
-   "name": "마포자이힐스테이트라첼스",
-   "ok": true,
-   "error": null
-  }
- ]
+ "collected_at": "2026-12-24T10:40:02+09:00",
+ "date": "2026-12-24",
+ "ok": false,
+ "error": "네이버 페이지에서 인증 토큰을 얻지 못했습니다 (차단 또는 페이지 구조 변경)",
+ "complexes": []
 }
